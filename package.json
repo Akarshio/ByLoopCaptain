@@ -1,0 +1,46 @@
+{
+  "name": "byloop-captain",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Captain Partner App",
+  "scripts": {
+    "android": "node ./scripts/configure-api.mjs && react-native run-android",
+    "ios": "node ./scripts/configure-api.mjs && react-native run-ios",
+    "start": "node ./scripts/configure-api.mjs && react-native start",
+    "typecheck": "tsc --noEmit",
+    "assets:link": "react-native-asset",
+    "android:debug": "node ./scripts/configure-api.mjs && cd android && gradlew.bat app:assembleDebug",
+    "android:release": "node ./scripts/configure-api.mjs --required && cd android && gradlew.bat app:assembleRelease",
+    "clean:metro": "react-native start --reset-cache",
+    "postinstall": "node ./scripts/copy-fonts.js && npx react-native-asset",
+    "api:configure": "node ./scripts/configure-api.mjs"
+  },
+  "dependencies": {
+    "@expo-google-fonts/plus-jakarta-sans": "0.4.2",
+    "@react-navigation/bottom-tabs": "7.23.0",
+    "@react-navigation/native": "7.5.4",
+    "@react-navigation/native-stack": "7.21.3",
+    "react": "19.3.0",
+    "react-native": "0.89.0",
+    "react-native-qrcode-svg": "6.3.59",
+    "react-native-safe-area-context": "5.11.1",
+    "react-native-screens": "4.31.0",
+    "react-native-svg": "15.16.2",
+    "@material-symbols-svg/react-native": "0.18.0",
+    "@react-native-async-storage/async-storage": "^2.2.0",
+    "@react-native-community/geolocation": "^3.4.0"
+  },
+  "devDependencies": {
+    "@babel/core": "7.26.0",
+    "@babel/preset-env": "7.26.0",
+    "@babel/runtime": "7.26.0",
+    "@react-native-community/cli": "21.0.0",
+    "@react-native/babel-preset": "0.89.0",
+    "@react-native/community-cli-plugin": "0.89.0",
+    "@react-native/metro-config": "0.89.0",
+    "@react-native/typescript-config": "0.89.0",
+    "@types/react": "19.3.4",
+    "react-native-asset": "2.3.0",
+    "typescript": "5.9.3"
+  }
+}

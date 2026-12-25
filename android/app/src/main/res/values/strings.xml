@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ByLoop Captain</string>
+    <string name="ride_location_channel_name">Active Ride location</string>
+    <string name="ride_location_channel_description">Location tracking while a Captain has an active Bike Ride.</string>
+</resources>
